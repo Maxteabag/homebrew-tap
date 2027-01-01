@@ -11,7 +11,7 @@ class Hotseat < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.2/hotseat_0.3.2_darwin_amd64.tar.gz"
-      sha256 "ef326aab95981c9d3b836ffd7d440b6192a098ec8fcd36920d7bbd46e6407c1b"
+      sha256 "aaa07875bf2d05de71dc94f96b181e3437ea77d79a5ea323f5ebbe94da5b9ea8"
 
       define_method(:install) do
         bin.install "hotseat"
@@ -19,7 +19,7 @@ class Hotseat < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.2/hotseat_0.3.2_darwin_arm64.tar.gz"
-      sha256 "69b2af70defe79e479ccca7cbee484169c20ae9bd617493583eedc38cf7e1518"
+      sha256 "33dc5b823b7b88c619c2b8f8970cfeb1e5815aaf219f0b790b282bf6843b630a"
 
       define_method(:install) do
         bin.install "hotseat"
@@ -30,14 +30,14 @@ class Hotseat < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.2/hotseat_0.3.2_linux_amd64.tar.gz"
-      sha256 "9a8f49a3a864f99b305eb2f5b2387f12621ec37f8351a2832cbabe518c80c108"
+      sha256 "507d73f8a402963aadba1580f8fa5325c1820e6ac72eccb8ca909a614193db23"
       define_method(:install) do
         bin.install "hotseat"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.2/hotseat_0.3.2_linux_arm64.tar.gz"
-      sha256 "cc1570ada748f5b545528e8b7dae327416e53c8c58e2ceca0eba08bc42cb5bd1"
+      sha256 "e7189642a300dcc193f39662da7277b61407ff7b54005ba84948c961a5e738c3"
       define_method(:install) do
         bin.install "hotseat"
       end
