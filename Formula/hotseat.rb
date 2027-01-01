@@ -5,21 +5,21 @@
 class Hotseat < Formula
   desc "Terminal dashboard and CLI for Claude Code and Codex accounts, their quota, and work a usage limit stopped"
   homepage "https://github.com/Maxteabag/hotseat"
-  version "0.3.3"
+  version "0.3.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.3/hotseat_0.3.3_darwin_amd64.tar.gz"
-      sha256 "e3e5d500e9c1ce9d6521558ae4f0dc7e2c3f07813539c46c12ec83ec2850a36a"
+      url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.4/hotseat_0.3.4_darwin_amd64.tar.gz"
+      sha256 "b0e6f4cd5af879b74a3308193501cb944b48a0ae8bdd5ce6420c5b49d1a722ce"
 
       define_method(:install) do
         bin.install "hotseat"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.3/hotseat_0.3.3_darwin_arm64.tar.gz"
-      sha256 "56bccafd59e03e1cfc6c8ce3afa97bd4334727093aaf7b0c87032294bcebc4bd"
+      url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.4/hotseat_0.3.4_darwin_arm64.tar.gz"
+      sha256 "8dbe7fbea7813ced94549c059b08859b8c003a92287f1aab720bc029be5f920f"
 
       define_method(:install) do
         bin.install "hotseat"
@@ -29,15 +29,15 @@ class Hotseat < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.3/hotseat_0.3.3_linux_amd64.tar.gz"
-      sha256 "05b6ed49edb479ad5b4719281717d12bd3c2694d57ec8d0214cab876732fe7bb"
+      url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.4/hotseat_0.3.4_linux_amd64.tar.gz"
+      sha256 "5925c4af7e15888097f34a4ad409882c03e60490a26d319ce90b862f52a8ce8c"
       define_method(:install) do
         bin.install "hotseat"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.3/hotseat_0.3.3_linux_arm64.tar.gz"
-      sha256 "e08847ca5386db8f5578aa3e6ff79383e29aa4a904cb58e6b168fc13f0247a6f"
+      url "https://github.com/Maxteabag/hotseat/releases/download/v0.3.4/hotseat_0.3.4_linux_arm64.tar.gz"
+      sha256 "4ef39c2e94563998736be09aafa8149c12d03dbe1979ba4ff2e14e88cc4f8e9c"
       define_method(:install) do
         bin.install "hotseat"
       end
